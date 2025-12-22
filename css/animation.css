@@ -17,7 +17,7 @@ div.middle {
 }
 .snsbtn:nth-child(1) { color: black; }
 .snsbtn:nth-child(2) { color: #DA4536; }
-.snsbtn:nth-child(3) { color: #4267b2; }
+.snsbtn:nth-child(3) { color: #FFCD00; }
 .snsbtn:nth-child(4) { color: #553424; }
 .snsbtn i {
     line-height: 4rem;
@@ -39,7 +39,7 @@ div.middle {
 }
 .snsbtn:nth-child(1)::before{ background-color: black;}
 .snsbtn:nth-child(2)::before{ background-color: #DA4536;}
-.snsbtn:nth-child(3)::before{ background-color: #4267b2;}
+.snsbtn:nth-child(3)::before{ background-color: #FFCD00;}
 .snsbtn:nth-child(4)::before{ background-color: #553424;}
 
 .snsbtn:hover::before {
@@ -59,3 +59,4 @@ div.middle {
         left: -10%;
     }
 }
+
